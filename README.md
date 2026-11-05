@@ -1,103 +1,24 @@
 
-# Hi there, I'm Phan Tan Phu 👋
+# Hi, I'm Phan Tan Phu 👋
 
-### Front-end Developer | JavaScript | ReactJS | Next.js
+I'm a **Front-end Developer** based in Vietnam, passionate about building modern and user-friendly web applications.
 
-I'm a passionate Front-end Developer based in Vietnam with 4+ years of professional experience building responsive, user-friendly, and high-performance web applications.
+I specialize in developing responsive websites using **JavaScript, ReactJS, Next.js, and jQuery**. I enjoy creating clean interfaces, optimizing performance, and exploring AI-powered solutions to improve development workflows.
 
-I specialize in developing enterprise management systems, e-commerce interfaces, and interactive websites, with a strong focus on UI/UX, performance optimization, and maintainable code.
+> "First, solve the problem. Then, write the code."
 
-## 👨‍💻 About Me
+## 💻 Tech Stack
 
-- 💼 Former Front-end Developer at Hazza (2021–2026)
-- 🎓 Information Technology graduate
-- 🚀 Experienced in ERP systems and commercial websites
-- 🎨 Passionate about UI/UX and responsive web design
-- 🔧 Experienced in REST API integration and debugging
-- 🤝 Familiar with Agile/Scrum collaboration
-- 🌱 Continuously learning modern web technologies
+- **Languages:** HTML5, CSS3, JavaScript (ES6+)
+- **Frameworks:** ReactJS, Next.js, jQuery
+- **Styling:** Tailwind CSS, Bootstrap, SCSS
+- **Tools:** Git, GitHub, Jira, Postman, Figma
+- **Other:** RESTful APIs, AJAX, Responsive Design
 
-## 🛠️ Tech Stack
+## 🤖 AI Skills & Tools
 
-**Languages**
-- HTML5, CSS3, JavaScript (ES6+)
-
-**Frameworks & Libraries**
-- ReactJS, Next.js, jQuery
-- Tailwind CSS, Bootstrap
-- Sass/SCSS, Less
-
-**Tools**
-- Git, GitHub, GitLab, Bitbucket
-- Jira, Postman, Figma
-- NPM, Yarn
-
-**Other Skills**
-- RESTful APIs, AJAX, Fetch, Axios
-- Responsive Design
-- Cross-browser Compatibility
-- UI/UX Optimization
-- Web Performance Optimization
-- Debugging & Testing
-
-## 💼 Professional Experience
-
-### Front-end Developer — Hazza
-**2021 – 2026**
-
-- Developed and maintained 20+ UI modules for ERP and commercial websites.
-- Built interactive interfaces using HTML, CSS, JavaScript and jQuery.
-- Integrated REST APIs with backend services.
-- Implemented forms, validation, search, filtering and pagination.
-- Optimized JavaScript and CSS to improve loading performance.
-- Improved responsive layouts and cross-browser compatibility.
-- Collaborated with designers and backend developers.
-- Participated in Agile/Scrum development processes.
-
-## 🚀 Featured Projects
-
-### Enterprise Resource Planning (ERP)
-Enterprise management system covering inventory, sales, production, orders and reporting.
-
-**Responsibilities:**
-- Developed interactive administrative interfaces.
-- Implemented dynamic forms and data tables.
-- Integrated backend APIs using AJAX.
-- Improved UI performance and usability.
-
-### ARK — Retail Kickstart
-Recruitment and talent development landing page.
-
-Website: https://ark.ananas.vn
-
-### AXGC Complete
-Skateboarding program information website.
-
-Website: https://axgc.ananas.vn
-
-### E-Raptors F.C.
-Football club website with player registration forms.
-
-Website: https://eraptorsfc.com
-
-### Ananas Football — Model Casting
-Campaign landing page featuring responsive image grids, content layouts and lazy loading.
-
-Website: https://football.ananas.vn/modelcasting
-
-## 🧪 Quality Assurance & Testing
-
-- UI/UX validation before production releases
-- Functional testing and bug reproduction
-- Responsive and cross-browser testing
-- Issue tracking with Jira
-- API response validation using Postman
-
-## 📫 Contact
-
-- Email: tanphuphan96@gmail.com
-- GitHub: https://github.com/phantanphubmt
-
----
-
-⭐ Always striving to build better web experiences.
+- **AI Tools:** ChatGPT, GitHub Copilot, Claude, Gemini
+- **AI-Assisted Development:** Code Generation, Refactoring, Debugging
+- **Prompt Engineering:** Writing and optimizing AI prompts
+- **AI for UI/UX:** Interface Design, Prototyping
+- **AI Productivity:** Workflow Automation, Documentation
